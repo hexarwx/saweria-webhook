@@ -1,0 +1,16 @@
+{
+  "name": "saweria-webhook",
+  "version": "1.0.0",
+  "description": "Webhook server for Saweria donations to Roblox",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["saweria", "webhook", "roblox"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0"
+  }
+}
